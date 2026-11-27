@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ENRIQUE SOLÁ ARQUITECTOS | Arquitectura e Interiorismo en Puebla</title>
+    <meta name="description"
+        content="Proyectos arquitectónicos, diseño de interiorismo, construcción y remodelación de alto nivel en Torre Natyvo, Puebla." />
+
+    <!-- Tipografías Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Iconos Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Hoja de Estilos -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Barra de progreso de lectura superior -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- HEADER / NAVEGACIÓN -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#inicio" class="brand" aria-label="Enrique Solá Arquitectos Inicio">
+                <div class="brand-monogram">ES</div>
+                <div class="brand-text">
+                    <span class="brand-title">ENRIQUE SOLÁ</span>
+                    <span class="brand-subtitle">ARQUITECTOS</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="navMenu" aria-label="Navegación Principal">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#estudio" class="nav-link">El Estudio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#portafolio" class="nav-link">Portafolio</a></li>
+                    <li><a href="#cotizacion" class="nav-link">Cotización</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="#cotizacion" class="btn btn-silver nav-cta-mobile">Agendar Cita</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#cotizacion" class="btn btn-outline-light header-btn">Solicitar Proyecto</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85"
+                alt="Residencia contemporánea diseñada por Enrique Solá Arquitectos" />
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-badge reveal">
+                <i class="ph ph-map-pin"></i> TORRE NATYVO, PUEBLA
+            </div>
+            <h1 class="hero-title reveal">
+                Arquitectura atemporal e <span class="text-silver-gradient">interiorismo de autor.</span>
+            </h1>
+            <p class="hero-description reveal">
+                Concebimos espacios residenciales y corporativos donde la pureza geométrica, la iluminación natural y la
+                precisión constructiva transforman la manera de habitar.
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#portafolio" class="btn btn-white">
+                    Explorar Obras <i class="ph ph-arrow-up-right"></i>
+                </a>
+                <a href="#cotizacion" class="btn btn-glass">
+                    Cotizar Proyecto
+                </a>
+            </div>
+
+            <div class="hero-metrics reveal">
+                <div class="metric-item">
+                    <span class="metric-number" data-target="52">0</span><span class="metric-plus">+</span>
+                    <span class="metric-label">Obras y Proyectos Documentados</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <span class="metric-number" data-target="100">0</span><span class="metric-plus">%</span>
+                    <span class="metric-label">Ejecución Llave en Mano</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <span class="metric-number">360°</span>
+                    <span class="metric-label">Diseño, Obra e Interiorismo</span>
+                </div>
+            </div>
+        </div>
+
+        <a href="#estudio" class="scroll-indicator" aria-label="Bajar a El Estudio">
+            <span>DESCUBRIR</span>
+            <div class="scroll-line"></div>
+        </a>
+    </section>
+
+    <!-- SOBRE LA EMPRESA / EL ESTUDIO -->
+    <section class="section about" id="estudio">
+        <div class="container about-grid">
+            <div class="about-media reveal">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+                        alt="Sala de estar minimalista con acabados en madera y piedra natural" />
+                </div>
+                <div class="about-img-secondary">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=85"
+                        alt="Detalle arquitectónico e iluminación cálida" />
+                </div>
+                <div class="about-floating-card">
+                    <span class="floating-monogram">ES</span>
+                    <div>
+                        <strong>Torre Natyvo</strong>
+                        <small>Sede Corporativa · Puebla, Méx.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-info reveal">
+                <span class="section-eyebrow">01 / EL ESTUDIO</span>
+                <h2 class="section-title">Precisión arquitectónica desde la concepción hasta el último detalle.</h2>
+                <p class="section-lead">
+                    En <strong>Enrique Solá Arquitectos</strong> fusionamos rigor estructural con sensibilidad estética
+                    para crear espacios sobrios, funcionales y perdurables.
+                </p>
+                <p class="about-text">
+                    Ubicados estratégicamente en <strong>Torre Natyvo, Puebla</strong>, desarrollamos proyectos
+                    integrales que abarcan desde el trazo arquitectónico inicial y la gestión de obra hasta el diseño de
+                    mobiliario fijo, iluminación escénica y curaduría de acabados en piedra, acero y maderas nobles.
+                </p>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <i class="ph ph-compass-tool"></i>
+                        <h3>Diseño de Autor</h3>
+                        <p>Propuestas espaciales únicas adaptadas al entorno, orientación solar y estilo de vida.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <i class="ph ph-buildings"></i>
+                        <h3>Ejecución Integral</h3>
+                        <p>Control técnico de obra, ingeniería de costos y supervisión rigurosa en cada etapa.</p>
+                    </div>
+                </div>
+
+                <div class="about-signature">
+                    <div class="signature-line"></div>
+                    <div>
+                        <strong>Arq. Enrique Solá</strong>
+                        <span>Director General · @enrique.sola_arquitectos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section services section-dark" id="servicios">
+        <div class="container">
+            <div class="section-header-center reveal">
+                <span class="section-eyebrow eyebrow-silver">02 / ESPECIALIDADES</span>
+                <h2 class="section-title text-white">Soluciones Integrales de Arquitectura y Construcción</h2>
+                <p class="section-subtitle text-gray">
+                    Acompañamos cada proyecto con metodología ejecutiva, visualización fotorrealista y estándares
+                    constructivos de alta gama.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Servicio 1 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-num">01</span>
+                        <i class="ph ph-blueprint service-icon"></i>
+                    </div>
+                    <h3>Proyectos Arquitectónicos</h3>
+                    <p>
+                        Anteproyecto, desarrollo ejecutivo, planos estructurales, modelado BIM y renders fotorrealistas
+                        para residencias contemporáneas y desarrollos verticales.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="ph ph-check"></i> Diseño conceptual y volumetría</li>
+                        <li><i class="ph ph-check"></i> Planos ejecutivos e ingenierías</li>
+                        <li><i class="ph ph-check"></i> Recorridos virtuales 3D</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 2 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-num">02</span>
+                        <i class="ph ph-armchair service-icon"></i>
+                    </div>
+                    <h3>Diseño de Interiorismo</h3>
+                    <p>
+                        Arquitectura interior, diseño de iluminación arquitectónica, carpintería a medida, selección de
+                        mármoles, texturas y ambientación de lujo.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="ph ph-check"></i> Iluminación escénica y cálida</li>
+                        <li><i class="ph ph-check"></i> Mobiliario fijo y vestidores</li>
+                        <li><i class="ph ph-check"></i> Paletas de materiales nobles</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 3 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-num">03</span>
+                        <i class="ph ph-hard-hat service-icon"></i>
+                    </div>
+                    <h3>Construcción Llave en Mano</h3>
+                    <p>
+                        Edificación residencial y comercial con administración transparente de recursos, cumplimiento de
+                        cronogramas y acabados de precisión.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="ph ph-check"></i> Cimentación y obra negra</li>
+                        <li><i class="ph ph-check"></i> Acabados de alta especificación</li>
+                        <li><i class="ph ph-check"></i> Supervisión y control de calidad</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 4 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-num">04</span>
+                        <i class="ph ph-wall service-icon"></i>
+                    </div>
+                    <h3>Remodelación y Rehabilitación</h3>
+                    <p>
+                        Transformación total de residencias, penthouses, oficinas corporativas y espacios comerciales
+                        para elevar su plusvalía y estética.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="ph ph-check"></i> Redistribución espacial</li>
+                        <li><i class="ph ph-check"></i> Renovación de fachadas y cocinas</li>
+                        <li><i class="ph ph-check"></i> Actualización de instalaciones</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA / PORTAFOLIO CON FILTROS Y LIGHTBOX -->
+    <section class="section portfolio" id="portafolio">
+        <div class="container">
+            <div class="portfolio-header reveal">
+                <div>
+                    <span class="section-eyebrow">03 / PORTAFOLIO SELECTO</span>
+                    <h2 class="section-title">Obras de Arquitectura e Interiorismo</h2>
+                </div>
+
+                <div class="filter-tabs" role="tablist" aria-label="Filtrar proyectos">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="arquitectura">Arquitectura</button>
+                    <button class="filter-btn" data-filter="interiorismo">Interiorismo</button>
+                    <button class="filter-btn" data-filter="remodelacion">Remodelación</button>
+                </div>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Proyecto 1 -->
+                <div class="gallery-item gallery-large reveal" data-category="arquitectura"
+                    data-title="Residencia Lomas · Fachada Contemporánea" data-location="Puebla, Pue."
+                    data-desc="Volumetría en concreto aparente, cristal templado de doble altura y cancelería negra minimalista.">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85"
+                        alt="Residencia contemporánea con jardín y ventanales" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">ARQUITECTURA</span>
+                        <h3>Residencia Lomas</h3>
+                        <p>Volumetría contemporánea · Puebla</p>
+                        <button class="gallery-zoom" aria-label="Ampliar imagen"><i
+                                class="ph ph-arrows-out-simple"></i></button>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="gallery-item reveal" data-category="interiorismo" data-title="Comedor & Cava Privada"
+                    data-location="Torre Natyvo, Puebla"
+                    data-desc="Iluminación lineal indirecta, cava climatizada en vidrio ahumado y carpintería en nogal.">
+                    <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=85"
+                        alt="Comedor contemporáneo con iluminación cálida" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">INTERIORISMO</span>
+                        <h3>Comedor & Cava Privada</h3>
+                        <p>Iluminación y carpintería de autor</p>
+                        <button class="gallery-zoom" aria-label="Ampliar imagen"><i
+                                class="ph ph-arrows-out-simple"></i></button>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="gallery-item reveal" data-category="interiorismo"
+                    data-title="Estancia Principal Minimalista" data-location="Angelópolis, Puebla"
+                    data-desc="Muros recubiertos en madera natural, mobiliario de líneas puras y mesas en mármol.">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+                        alt="Sala minimalista con paneles de madera" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">INTERIORISMO</span>
+                        <h3>Estancia Principal</h3>
+                        <p>Minimalismo cálido y mármol</p>
+                        <button class="gallery-zoom" aria-label="Ampliar imagen"><i
+                                class="ph ph-arrows-out-simple"></i></button>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="gallery-item reveal" data-category="remodelacion" data-title="Cocina Integral de Autor"
+                    data-location="San Andrés Cholula, Pue."
+                    data-desc="Isla monolítica en piedra sinterizada, campana escultórica en acero y tonos neutros.">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85"
+                        alt="Cocina moderna con isla central y madera" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">REMODELACIÓN</span>
+                        <h3>Cocina Integral Monolítica</h3>
+                        <p>Remodelación residencial integral</p>
+                        <button class="gallery-zoom" aria-label="Ampliar imagen"><i
+                                class="ph ph-arrows-out-simple"></i></button>
+                    </div>
+                </div>
+
+                <!-- Proyecto 5 -->
+                <div class="gallery-item reveal" data-category="interiorismo" data-title="Suite & Baño en Mármol Blanco"
+                    data-location="Puebla, Pue."
+                    data-desc="Placas de mármol natural de piso a techo, luminarias suspendidas y espejos retroiluminados.">
+                    <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=85"
+                        alt="Baño de lujo revestido en mármol" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">INTERIORISMO</span>
+                        <h3>Baño Master en Mármol</h3>
+                        <p>Acabados pétreos e iluminación</p>
+                        <button class="gallery-zoom" aria-label="Ampliar imagen"><i
+                                class="ph ph-arrows-out-simple"></i></button>
+                    </div>
+                </div>
+
+                <!-- Proyecto 6 -->
+                <div class="gallery-item gallery-wide reveal" data-category="arquitectura"
+                    data-title="Residencia Nocturna · Concreto y Acero" data-location="La Vista, Puebla"
+                    data-desc="Integración de celosías metálicas, piedra volcánica y volados estructurales de gran claro.">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85"
+                        alt="Fachada arquitectónica moderna iluminada de noche" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">ARQUITECTURA Y OBRA</span>
+                        <h3>Residencia Concreto & Acero</h3>
+                        <p>Proyecto ejecutivo y construcción · Puebla</p>
+                        <button class="gallery-zoom" aria-label="Ampliar imagen"><i
+                                class="ph ph-arrows-out-simple"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COTIZACIÓN INTERACTIVA -->
+    <section class="section quote-section" id="cotizacion">
+        <div class="container">
+            <div class="quote-wrapper reveal">
+                <div class="quote-info">
+                    <span class="section-eyebrow eyebrow-silver">04 / COTIZACIÓN DE PROYECTO</span>
+                    <h2 class="section-title text-white">Inicia tu proyecto con nuestro equipo en Puebla.</h2>
+                    <p class="quote-desc">
+                        Cuéntanos los alcances de tu obra o remodelación. Analizamos superficie, ubicación y
+                        requerimientos técnicos para presentarte una propuesta estructurada.
+                    </p>
+
+                    <div class="quote-steps">
+                        <div class="q-step">
+                            <span class="q-step-num">1</span>
+                            <div>
+                                <h4>Diagnóstico Inicial</h4>
+                                <p>Revisamos tus necesidades, terreno o inmueble existente.</p>
+                            </div>
+                        </div>
+                        <div class="q-step">
+                            <span class="q-step-num">2</span>
+                            <div>
+                                <h4>Propuesta Técnica y Económica</h4>
+                                <p>Definimos alcances de diseño, tiempos de ejecución e inversión estimada.</p>
+                            </div>
+                        </div>
+                        <div class="q-step">
+                            <span class="q-step-num">3</span>
+                            <div>
+                                <h4>Reunión en Torre Natyvo</h4>
+                                <p>Sesión personalizada en nuestras oficinas en Puebla o videollamada.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="quote-form" id="quoteForm" novalidate>
+                    <h3>Solicitar Cotización</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Carlos Mendoza" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 222 123 4567" required />
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico *</label>
+                            <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="servicio">Tipo de servicio *</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="Proyecto Arquitectónico">Proyecto Arquitectónico</option>
+                                <option value="Diseño de Interiorismo">Diseño de Interiorismo</option>
+                                <option value="Construcción Llave en Mano">Construcción Llave en Mano</option>
+                                <option value="Remodelación Integral">Remodelación Integral</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="metros">Superficie aproximada (m²)</label>
+                            <input type="number" id="metros" name="metros" placeholder="Ej. 250" min="10" />
+                        </div>
+                        <div class="form-group">
+                            <label for="ubicacion">Zona / Ubicación del proyecto</label>
+                            <input type="text" id="ubicacion" name="ubicacion"
+                                placeholder="Ej. Lomas de Angelópolis, Puebla" />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Detalles del proyecto *</label>
+                        <textarea id="mensaje" name="mensaje" rows="4"
+                            placeholder="Describe brevemente tu proyecto, estilo deseado o fecha estimada de inicio..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-black btn-block">
+                        Enviar Solicitud de Cotización <i class="ph ph-paper-plane-tilt"></i>
+                    </button>
+
+                    <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO Y UBICACIÓN -->
+    <section class="section contact" id="contacto">
+        <div class="container contact-grid">
+            <div class="contact-details reveal">
+                <span class="section-eyebrow">05 / CONTÁCTANOS</span>
+                <h2 class="section-title">Visítanos en Torre Natyvo, Puebla</h2>
+                <p class="contact-lead">
+                    Atendemos proyectos residenciales, comerciales y corporativos en Puebla y toda la República Mexicana
+                    previa cita.
+                </p>
+
+                <div class="contact-cards">
+                    <div class="c-card">
+                        <div class="c-icon"><i class="ph ph-map-pin-line"></i></div>
+                        <div>
+                            <h4>Ubicación del Estudio</h4>
+                            <p>Torre Natyvo, Puebla, Puebla, México</p>
+                        </div>
+                    </div>
+
+                    <div class="c-card">
+                        <div class="c-icon"><i class="ph ph-instagram-logo"></i></div>
+                        <div>
+                            <h4>Instagram Oficial</h4>
+                            <a href="https://www.instagram.com/enrique.sola_arquitectos/" target="_blank"
+                                rel="noopener noreferrer">
+                                @enrique.sola_arquitectos
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="c-card">
+                        <div class="c-icon"><i class="ph ph-clock"></i></div>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <p>Lunes a Viernes: 9:00 AM – 6:30 PM<br />Sábados: Previa cita</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-bar">
+                    <span>Síguenos en redes:</span>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/enrique.sola_arquitectos/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Instagram Enrique Solá Arquitectos">
+                            <i class="ph ph-instagram-logo"></i>
+                        </a>
+                        <a href="#cotizacion" aria-label="Enviar mensaje directo">
+                            <i class="ph ph-envelope-simple"></i>
+                        </a>
+                        <a href="#portafolio" aria-label="Portafolio de obras">
+                            <i class="ph ph-buildings"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-map reveal">
+                <iframe title="Ubicación Torre Natyvo Puebla"
+                    src="https://www.google.com/maps?q=Torre+Natyvo+Puebla&output=embed" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="brand">
+                    <div class="brand-monogram">ES</div>
+                    <div class="brand-text">
+                        <span class="brand-title">ENRIQUE SOLÁ</span>
+                        <span class="brand-subtitle">ARQUITECTOS</span>
+                    </div>
+                </div>
+                <p>
+                    Proyectos arquitectónicos y de interiorismo. Diseño contemporáneo, construcción y remodelación desde
+                    Torre Natyvo, Puebla.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#estudio">El Estudio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#portafolio">Portafolio</a></li>
+                    <li><a href="#cotizacion">Cotización</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Especialidades</h4>
+                <ul>
+                    <li><a href="#servicios">Proyectos Arquitectónicos</a></li>
+                    <li><a href="#servicios">Diseño de Interiorismo</a></li>
+                    <li><a href="#servicios">Construcción Residencial</a></li>
+                    <li><a href="#servicios">Remodelación Integral</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Conecta</h4>
+                <p>Torre Natyvo, Puebla, México</p>
+                <a href="https://www.instagram.com/enrique.sola_arquitectos/" target="_blank" rel="noopener noreferrer"
+                    class="footer-ig-btn">
+                    <i class="ph ph-instagram-logo"></i> @enrique.sola_arquitectos
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; <span id="currentYear"></span> ENRIQUE SOLÁ ARQUITECTOS. Todos los derechos reservados.</p>
+                <p>Torre Natyvo · Puebla, México</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL PARA GALERÍA -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar vista ampliada">
+            <i class="ph ph-x"></i>
+        </button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="" />
+            <div class="lightbox-caption">
+                <span id="lightboxLocation"></span>
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
